@@ -46,15 +46,21 @@ const ExperienceSection = () => {
                             Work
                         </Typography>
                         <ExperienceItem
+                            title={'IRS Software Solution (M) Sdn. Bhd.'}
+                            position={'Software Developer'}
+                            date={'2022 – Present'}
+                            detail={'I use React and ASP.NET Core to build real-time dashboards and AI tools that help users explore sales and inventory data.'}
+                        />
+                        <ExperienceItem
                             title={'NextOn IT Solutions Sdn. Bhd.'}
                             position={'IT Developer (Level II/ Intermediate)'}
-                            date={'Oct. 2018 – May 2021'}
+                            date={'2018 – 2021'}
                             detail={'Hands-on experience in ASP.NET and ReactJS through rebuild & maintenance of existing company web applications.'}
                         />
                         <ExperienceItem
                             title={'Beuniq Sdn. Bhd.'}
                             position={'Game Programmer (Intern)'}
-                            date={'Mar. 2017 – Jun. 2017'}
+                            date={'2017'}
                             detail={'Hands-on experience in Unity by designing and developing game concept into demonstration product.'}
                         />
                     </Box>

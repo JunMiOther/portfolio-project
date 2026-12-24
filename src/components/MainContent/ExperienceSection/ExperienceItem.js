@@ -1,4 +1,4 @@
-import { Box, Grid, Typography } from '@mui/material'
+import { Box, Typography } from '@mui/material'
 import { makeStyles } from '@mui/styles';
 import React from 'react';
 
@@ -52,18 +52,22 @@ const useStyles = makeStyles((theme) => {
             backgroundImage: 'linear-gradient(159deg, rgb(36, 36, 46) 0%, rgb(36, 39, 41) 100%)',
             background: 'linear-gradient(159deg,#2d2d3a 0%,#2b2b35 100%)',
             boxShadow: 'rgb(12 12 16 / 20%) 0px 3px 8px 0px',
-            height: '100%',
-            display: 'flex',
-            alignItems: 'flex-start',
-            flexDirection: 'column',
+            minWidth: 0,
             flexGrow: 1,
-            marginBottom: theme.spacing(4),
+            marginBottom: theme.spacing(3),
             '$experienceItem:last-child &': {
                 marginBottom: '0'
             },
         },
         expContentHeader: {
-            width: '220px',
+            display: 'flex',
+            alignItems: 'flex-start',
+            flexWrap: 'wrap',
+            gap: theme.spacing(1, 2),
+            marginBottom: theme.spacing(1.5),
+        },
+        expContentHeading: {
+            flex: '1 1 200px',
         },
         expContentTitleTxt: {
             fontSize: 14,
@@ -71,14 +75,13 @@ const useStyles = makeStyles((theme) => {
         },
         expContentPositionTxt: {
             fontSize: 13,
+            marginTop: theme.spacing(0.5),
         },
         expContentDate: {
-            width: '155px',
+            whiteSpace: 'nowrap',
             backgroundColor: '#1a1a22',
             borderRadius: '15px',
-            padding: '5px 15px',
-        },
-        expContentDateTxt: {
+            padding: theme.spacing(0.5, 1.5),
             fontSize: 12,
         },
         expContentDetailTxt: {
@@ -92,26 +95,20 @@ const ExperienceItem = ({ title, position, date, detail }) => {
 
     return (
         <Box className={classes.experienceItem}>
-            <Box className={classes.expContent} p={4}>
-                <Grid container justifyContent={'space-between'}>
-                    <Grid item mr={2}>
-                        <Box className={classes.expContentHeader}>
-                            <Typography className={classes.expContentTitleTxt} color='text.primary' mb={0}>
-                                {title}
-                            </Typography>
-                            <Typography className={classes.expContentPositionTxt} color='text.third' mb={2}>
-                                {position}
-                            </Typography>
-                        </Box>
-                    </Grid>
-                    <Grid item>
-                        <Box className={classes.expContentDate} mb={2}>
-                            <Typography className={classes.expContentDateTxt} color='text.third'>
-                                {date}
-                            </Typography>
-                        </Box>
-                    </Grid>
-                </Grid>
+            <Box className={classes.expContent} p={{ xs: 2, sm: 3 }}>
+                <Box className={classes.expContentHeader}>
+                    <Box className={classes.expContentHeading}>
+                        <Typography className={classes.expContentTitleTxt} color='text.primary'>
+                            {title}
+                        </Typography>
+                        <Typography className={classes.expContentPositionTxt} color='text.third'>
+                            {position}
+                        </Typography>
+                    </Box>
+                    <Typography className={classes.expContentDate} color='text.third'>
+                        {date}
+                    </Typography>
+                </Box>
                 <Typography className={classes.expContentDetailTxt} color='text.third'>
                     {detail}
                 </Typography>
