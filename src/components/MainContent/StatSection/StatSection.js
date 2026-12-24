@@ -22,7 +22,7 @@ const StatSection = () => {
                 </Grid>
                 <Grid item xs={12} sm={4}>
                     <StatItem
-                        score={'5'}
+                        score={'6'}
                         title={'Personal Projects'}
                     />
                 </Grid>

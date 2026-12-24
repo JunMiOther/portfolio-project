@@ -27,6 +27,15 @@ const ProjectSection = () => {
             <Grid container spacing={4}>
                 <Grid item xs={12} sm={6} md={4}>
                     <ProjectItem
+                        title="Fitness Aspire"
+                        description="A personal training website where people in Malaysia and Singapore can browse coach profiles and enquire via WhatsApp."
+                        tools="Astro, React, TypeScript, Tailwind CSS"
+                        link="https://fitnessaspire.asia/"
+                        linkLabel="Visit Website"
+                    />
+                </Grid>
+                <Grid item xs={12} sm={6} md={4}>
+                    <ProjectItem
                         title={'Portfolio'}
                         description={"Front-End Web Application personalized to showcase user's skills, qualifications, education and work experiences in a creative way."}
                         tools={'ReactJS, Redux Toolkit, Material-UI'}

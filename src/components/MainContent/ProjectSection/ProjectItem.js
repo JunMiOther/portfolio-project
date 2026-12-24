@@ -35,7 +35,7 @@ const useStyles = makeStyles((theme) => {
     }
 })
 
-const ProjectItem = ({ title, description, tools, link }) => {
+const ProjectItem = ({ title, description, tools, link, linkLabel = 'GITHUB' }) => {
     const classes = useStyles();
 
     return (
@@ -58,7 +58,7 @@ const ProjectItem = ({ title, description, tools, link }) => {
                 href={link}
                 target='_blank'
             >
-                GITHUB
+                {linkLabel}
             </Button>
         </Box>
     )
