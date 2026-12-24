@@ -35,11 +35,9 @@ const UserSection = () => {
             <Typography className={classes.userNameTxt} color='text.primary' mb={1}>
                 Chan Jun Ming
             </Typography>
-            <Typography className={classes.userDetailTxt} color='text.third'>
-                Web Developer
-            </Typography>
-            <Typography className={classes.userDetailTxt} color='text.third'>
-                Full Stack
+            <Typography className={classes.userDetailTxt} color='text.third' align='center'>
+                Software Engineer<br />
+                AI &amp; Data
             </Typography>
         </Box>
     )

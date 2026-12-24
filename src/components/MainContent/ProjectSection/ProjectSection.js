@@ -20,7 +20,7 @@ const ProjectSection = () => {
     const classes = useStyles();
 
     return (
-        <Box className={classes.projectSection}>
+        <Box className={classes.projectSection} mb={5}>
             <Typography className={classes.projectSectionTxt} component='span' color='text.primary' mb={3}>
                 My Projects
             </Typography>

@@ -11,7 +11,6 @@ const useStyles = makeStyles((theme) => {
         },
         infoSkillTitleTxt: {
             fontSize: '14px',
-            textTransform: 'capitalize',
         },
         infoSkillItem: {
             backgroundColor: 'transparent',
@@ -30,10 +29,14 @@ const InfoSkill = () => {
     const classes = useStyles();
 
     const skills = {
-        'Programming': ['JavaScript', 'TypeScript', 'C#', 'SQL', 'HTML', 'CSS'],
-        'Front-End': ['ReactJS', 'Material-UI', 'Redux', 'Redux Toolkit'],
-        'Back-End': ['Express.js', 'Node.js', 'SignalR', 'ASP.NET', 'ASP.NET Core', 'Google Cloud Platform'],
-        'Tools': ['Git', 'SVN', 'Postman', 'Visual Studio Code', 'Unity'],
+        'Languages': ['C#', 'TypeScript', 'JavaScript', 'SQL', 'CSS'],
+        'AI Engineering': ['OpenAI Responses API', 'Agent Orchestration', 'LLM Evaluation', 'Promptfoo'],
+        'Data Engineering': ['SQL Server', 'ETL', 'Hangfire', 'Cube.js', 'DevExpress Dashboard'],
+        'Backend': ['ASP.NET Core', 'Entity Framework Core', 'Dapper', 'SignalR', 'SqlTableDependency', 'Supabase'],
+        'Frontend': ['React', 'Next.js', 'TanStack Query', 'IndexedDB', 'React Hook Form', 'Zod'],
+        'Testing & Observability': ['Playwright', 'Vitest', 'xUnit', 'OpenTelemetry', 'Aspire Dashboard'],
+        'CI/CD & Deployment': ['GitHub Actions', 'Docker Compose', 'Vercel'],
+        'AI Development Tools': ['Codex', 'Cursor', 'Stitch'],
     };
 
     return (

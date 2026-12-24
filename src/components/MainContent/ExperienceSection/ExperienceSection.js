@@ -19,8 +19,33 @@ const ExperienceSection = () => {
     const classes = useStyles();
 
     return (
-        <Box className={classes.experienceSection} my={3} mb={5}>
+        <Box className={classes.experienceSection} mb={3}>
             <Grid container spacing={4}>
+                <Grid item xs={12} md={6}>
+                    <Box>
+                        <Typography className={classes.experienceItemTxt} component='div' color='text.primary' mb={3}>
+                            Work
+                        </Typography>
+                        <ExperienceItem
+                            title={'IRS Software Solution (M) Sdn. Bhd.'}
+                            position={'Software Developer'}
+                            date={'2022 – Present'}
+                            detail={'Built real-time dashboards and an AI agent that answers business questions with tables and charts.'}
+                        />
+                        <ExperienceItem
+                            title={'NextOn IT Solutions Sdn. Bhd.'}
+                            position={'IT Developer (Level II/ Intermediate)'}
+                            date={'2018 – 2021'}
+                            detail={'Developed and maintained the SignalR WebSocket server and migrated web applications to React.'}
+                        />
+                        <ExperienceItem
+                            title={'Beuniq Sdn. Bhd.'}
+                            position={'Game Programmer (Intern)'}
+                            date={'2017'}
+                            detail={'Prototyped game concepts in Unity and contributed to code reviews and playtesting.'}
+                        />
+                    </Box>
+                </Grid>
                 <Grid item xs={12} md={6}>
                     <Box>
                         <Typography className={classes.experienceItemTxt} component='div' color='text.primary' mb={3}>
@@ -37,31 +62,6 @@ const ExperienceSection = () => {
                             position={'Foundation in Information Technology'}
                             date={'Jun. 2014 – Jun. 2015'}
                             detail={'Graduated with CGPA of 3.71/first class honors.'}
-                        />
-                    </Box>
-                </Grid>
-                <Grid item xs={12} md={6}>
-                    <Box>
-                        <Typography className={classes.experienceItemTxt} component='div' color='text.primary' mb={3}>
-                            Work
-                        </Typography>
-                        <ExperienceItem
-                            title={'IRS Software Solution (M) Sdn. Bhd.'}
-                            position={'Software Developer'}
-                            date={'2022 – Present'}
-                            detail={'I use React and ASP.NET Core to build real-time dashboards and AI tools that help users explore sales and inventory data.'}
-                        />
-                        <ExperienceItem
-                            title={'NextOn IT Solutions Sdn. Bhd.'}
-                            position={'IT Developer (Level II/ Intermediate)'}
-                            date={'2018 – 2021'}
-                            detail={'Hands-on experience in ASP.NET and ReactJS through rebuild & maintenance of existing company web applications.'}
-                        />
-                        <ExperienceItem
-                            title={'Beuniq Sdn. Bhd.'}
-                            position={'Game Programmer (Intern)'}
-                            date={'2017'}
-                            detail={'Hands-on experience in Unity by designing and developing game concept into demonstration product.'}
                         />
                     </Box>
                 </Grid>

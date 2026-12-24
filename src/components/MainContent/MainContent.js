@@ -50,8 +50,8 @@ const MainContent = () => {
             <Box className={classes.content} px={{ xs: 2, lg: 4 }}>
                 <BannerSection />
                 <StatSection />
-                <ProjectSection />
                 <ExperienceSection />
+                <ProjectSection />
             </Box>
         </Box>
     )
